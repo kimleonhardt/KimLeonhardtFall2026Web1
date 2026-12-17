@@ -1,0 +1,152 @@
+body {
+	background-color: #f5f1dd;
+	color: #000000;
+	margin: 0;
+	font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+	display: flex;
+	gap: 30px;
+	padding: 20px 50px;
+	background-color: #000000;
+	font-family: 'Playfair Display', serif;
+	font-size: 20px;
+	font-style: italic;
+}
+
+.navbar a {
+	color: #f5f1dd;
+	text-decoration: none;
+}
+
+.navbar a:hover {
+	color: #fe8e69;
+}
+
+.image-box {
+	background-image: url('../images/background.jpg');
+	width: 100%;
+	min-height: 100vh;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	position: relative;
+}
+
+.wrapper {
+	background-color: #000000;
+	color: #f5f1dd;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	padding: 30px;
+}
+
+.container {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+.grid-title {
+	text-align: center;
+	margin: 30px 0 10px 0;
+	font-family: 'Inknut Antiqua', serif;
+}
+
+.projects-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+	max-width: 1200px;
+	margin: 20px auto 50px auto;
+	padding: 0 20px;
+}
+
+.grid-card {
+	background-color: #ffffff;
+	border: 2px solid #000000;
+	border-radius: 10px;
+	padding: 15px;
+	text-align: center;
+}
+
+.grid-card img {
+	width: 100%;
+	height: 220px;
+	object-fit: cover;
+	border-radius: 8px;
+	display: block;
+}
+
+#p5-canvas-box {
+	display: flex;
+	justify-content: center;
+	margin: 10px 0;
+}
+
+/* 1 Pure CSS Animation */
+@keyframes pulseBox {
+	0% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.08);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
+
+.grid-card img.animated-box {
+	width: 60px;
+	height: 60px;
+	margin: 12px auto;
+	border-radius: 6px;
+	object-fit: contain;
+	display: block;
+	animation: pulseBox 2s infinite;
+}
+
+button {
+	background-color: #480264;
+	color: #f5f1dd;
+	border: none;
+	padding: 10px 16px;
+	margin: 8px 4px;
+	border-radius: 6px;
+	cursor: pointer;
+	font-family: 'Playfair Display', serif;
+	font-size: 16px;
+}
+
+.image-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 20px;
+	max-width: 700px;
+	width: 100%;
+}
+
+.image-grid img {
+	width: 100%;
+	height: 250px;
+	object-fit: cover;
+	display: block;
+	border-radius: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
