@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>PROPOSAL</title>
+	<link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+
+	<div class="container">
+		<header>
+			<h1>Proposal Website</h1>
+			<h2>Kim Leonhardt</h2>
+		</header>
+		<main>
+
+			<div class="animated"></div>
+
+			<article>
+				<h2>A Seamstress Guide</h2>
+				<section>
+					
+
+				</section>
+				<section>
+					<h3>Beginner's Guide to Sewing</h3>
+
+					
+
+					<p>For this website i am planning to create a guide for beginners that want to learn how to sew. I will give fun facts about sewing through slide toggles and maybe buttons. I will try to keep the color scheme very simple and clear. The website should be organized in a way that beginners can easily navigate it if they want help or inspiration. I will use interactive p5 animation where one can invision their next poject. My css animation could be something like a spin. I am planning to keep the colors muted and consistend so that they don't distract from the information on the page</p>
+					
+				</section>
+				<section>
+					
+			
+					<div id="flip">Push me!</div>
+					<div id="panel">Fun Fact!</div>
+
+					<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+					<script>
+						$(document).ready(function () {
+							$("#flip").click(function () {
+								$("#panel").slideToggle("fast"); // try "slow" 
+							});
+						});
+					</script>
+				</section>
+			</article>
+
+		</main>
+
+
+
+		<aside>
+			
+			<p>The Website will be a useful tool for people trying to get into sewing</p>
+		</aside>
+
+		<footer>
+			<h2>Kim Leonhardt</h2>
+
+		</footer>
+
+	</div>
+
+
+
+</body>
+
+</html>
